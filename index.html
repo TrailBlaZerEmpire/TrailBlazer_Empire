@@ -136,10 +136,11 @@
       .featured-heading { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 1.35rem; }
       .featured-heading h2 { margin: .45rem 0 0; color: var(--ink); font-size: clamp(1.25rem,2.1vw,1.85rem); line-height: 1; letter-spacing: -.05em; white-space: nowrap; }
       .featured-heading p { max-width: 25rem; margin: 0 0 .15rem; color: var(--muted); font-size: .78rem; line-height: 1.45; text-align: right; }
-      .featured-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .7rem; }
+      .featured-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .7rem; }
       .featured-card { --card-accent: var(--green); position: relative; min-height: 10.5rem; display: flex; flex-direction: column; padding: 1rem; border: 1px solid var(--stone); border-top: 3px solid var(--card-accent); border-radius: var(--radius-md); background: rgba(255,255,255,.82); color: var(--ink); text-decoration: none; box-shadow: 0 10px 24px rgba(71,63,48,.05); transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease, background 220ms ease; }
       .featured-card:nth-child(2) { --card-accent: var(--gold); }
       .featured-card:nth-child(3) { --card-accent: #6654a3; }
+      .featured-card:nth-child(4) { --card-accent: #2f8fa3; }
       .featured-card:hover, .featured-card:focus-visible { transform: translateY(-4px); border-color: color-mix(in srgb,var(--card-accent) 48%,var(--stone)); background: white; box-shadow: 0 22px 42px rgba(71,63,48,.12); }
       .featured-card-label { color: var(--card-accent); font-size: .62rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
       .featured-card h3 { margin: .55rem 0 .3rem; font-size: clamp(1.05rem,1.55vw,1.3rem); line-height: 1.08; letter-spacing: -.035em; }
@@ -215,6 +216,7 @@
         .featured-heading { align-items: flex-start; flex-direction: column; gap: .6rem; }
         .featured-heading h2 { white-space: normal; }
         .featured-heading p { text-align: left; }
+        .featured-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
         .venture, .venture:nth-child(1), .venture:nth-child(2) { grid-column: span 6; }
         .venture:last-child { grid-column: 1/-1; }
       }
@@ -285,6 +287,9 @@
             </a>
             <a class="featured-card" href="https://promotion-inside-portfolio.trailblazerempire.com/" target="_blank" rel="noopener noreferrer" onclick="trackFeaturedSolution('Inside Portfolio', 'https://promotion-inside-portfolio.trailblazerempire.com/')">
               <span class="featured-card-label">Inside Portfolio</span><h3>Investing Without Clarity?</h3><p>Learn through real-world portfolio transparency.</p><span class="featured-cta">See Inside the Portfolio</span>
+            </a>
+            <a class="featured-card" href="https://macro-intel.trailblazerempire.com/" target="_blank" rel="noopener noreferrer" onclick="trackFeaturedSolution('Macro Intel', 'https://macro-intel.trailblazerempire.com/')">
+              <span class="featured-card-label">Institutional Intelligence</span><h3>Navigating Economic Uncertainty?</h3><p>Understand the forces shaping economies, markets and capital flows.</p><span class="featured-cta">Explore Macro Intel</span>
             </a>
           </div>
         </div>
